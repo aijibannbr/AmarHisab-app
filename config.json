@@ -1,4 +1,12 @@
 {
   "coffee": true,
-  "messages": ["As-salamualaikum. This is Aijiban, the AmarHisab developer. May allah grant us as frugal as we need to be!"]
+  "messages": [
+    {
+      "id": "2026-12-07-welcome",
+      "title_en": "A note from the developer",
+      "body_en": "As-salamualaikum. This is A.I. Jiban, the AmarHisab developer. May Allah grant us as frugal as we need to be!",
+      "title_bn": "ডেভেলপারের পক্ষ থেকে",
+      "body_bn": "আসসালামু আলাইকুম। আল্লাহ আমাদের যতটুকু মিতব্যয়ী হওয়া দরকার, ততটুকু হওয়ার তৌফিক দিন! -'আমার হিসাব' অ্যাপ ডেভেলপার এ.আই. জীবন"
+    }
+  ]
 }
